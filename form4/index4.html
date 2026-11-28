@@ -1,14 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style4.css">
 </head>
-<body>
-    
 
-<script src="script4.js"></script>    
+<body>
+
+    <div class="container">
+
+        <h1>Objednávka</h1>
+
+        <form id="objednavka">
+
+            <label for="produkt">Vyberte produkt</label>
+            <select id="produkt">
+                <option value="">Vyberte produkt</option>
+                <option value="Tričko">Tričko – 300 Kč</option>
+                <option value="Mikina">Mikina – 700 Kč</option>
+                <option value="Kalhoty">Kalhoty – 500 Kč</option>
+            </select>
+
+            <label for="pocet">Počet kusů</label>
+            <input type="number" id="pocet" min="1">
+
+            <label for="doprava">Způsob dopravy</label>
+            <select id="doprava">
+                <option value="">Vyberte dopravu</option>
+                <option value="0">Osobní odběr – zdarma</option>
+                <option value="80">Zásilkovna – 80 Kč</option>
+                <option value="120">Kurýr – 120 Kč</option>
+            </select>
+
+            <button type="submit">Objednat</button>
+
+        </form>
+
+    </div>
+
+    <script src="script4.js"></script>
 </body>
+
 </html>
